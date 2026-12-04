@@ -3,7 +3,7 @@
 {
 	"name": "Python 3",
 	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
-	"image": "mcr.microsoft.com/devcontainers/python:2-3.12-trixie",
+	"image": "mcr.microsoft.com/devcontainers/python:2-3.12-trixie@sha256:132c3dc2b618d194d5d56e4b385e11f5f67b265008a3d7cdddf806ab3ff8572b",
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	"features": {
