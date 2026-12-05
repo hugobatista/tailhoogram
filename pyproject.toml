@@ -84,7 +84,7 @@ precision = 2
 
 [tool.ruff]
 line-length = 120
-target-version = "py312"
+# target-version is omitted: Ruff infers it from requires-python.
 exclude = [
     ".git",
     "__pycache__",
@@ -112,7 +112,7 @@ url = "https://pypi.org/simple"
 explicit = true
 
 [tool.mypy]
-python_version = "3.12"
+# python_version is omitted: mypy uses the interpreter selected by .python-version.
 incremental = false
 files = ["src", "tests"]
 mypy_path = "src"
