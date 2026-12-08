@@ -15,7 +15,7 @@ Can be deployed on Cloudflare Workers, even with the free tier.
 
 ## Quick Start
 
-**Prerequisites:** Python 3.12+ (runtime pinned in `.python-version`), `uv`, Tailscale account, Telegram bot token
+**Prerequisites:** Python (see `pyproject.toml` for the supported floor; runtime pinned in `.python-version`), `uv`, Tailscale account, Telegram bot token
 
 ```bash
 # Install

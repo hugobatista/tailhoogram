@@ -20,7 +20,7 @@ PRs that are too large to review efficiently will be asked to be split.
 
 ## Prerequisites
 
-- **Python 3.12+**
+- **Python** — see `pyproject.toml` for the supported floor.
 - **uv** (installed globally) — see [docs.astral.sh/uv](https://docs.astral.sh/uv/)
 
 ## Getting Started
