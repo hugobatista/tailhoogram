@@ -1,6 +1,5 @@
 [![GitHub Tag](https://img.shields.io/github/v/tag/hugobatista/tailhoogram?logo=github&label=latest)](https://go.hugobatista.com/gh/tailhoogram/releases)
-[![Test](https://go.hugobatista.com/gh/tailhoogram/actions/workflows/test.yml/badge.svg)](https://go.hugobatista.com/gh/tailhoogram/actions/workflows/test.yml)
-[![Lint](https://go.hugobatista.com/gh/tailhoogram/actions/workflows/lint.yml/badge.svg)](https://go.hugobatista.com/gh/tailhoogram/actions/workflows/lint.yml)
+[![CI](https://go.hugobatista.com/gh/tailhoogram/actions/workflows/ci.yml/badge.svg)](https://go.hugobatista.com/gh/tailhoogram/actions/workflows/ci.yml)
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/hugobatista/tailhoogram)
 # TailHoogram 📡
